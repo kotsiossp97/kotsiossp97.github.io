@@ -20,10 +20,11 @@ const Navbar: React.FC = () => {
 
   return (
     <AppBar
+      component="header"
       position="static"
       sx={{ flexGrow: 0, zIndex: (theme) => theme.zIndex.drawer + 1 }}
     >
-      <Toolbar>
+      <Toolbar component="nav" aria-label="Primary">
         <IconButton
           size="large"
           edge="start"

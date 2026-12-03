@@ -1,0 +1,17 @@
+# Konstantinos Andreou Portfolio
+
+> Personal software engineering portfolio for Konstantinos Andreou.
+
+## Canonical
+- https://portfolio.konstantinos.online/
+
+## Key pages
+- Home: https://portfolio.konstantinos.online/
+
+## Summary
+This site contains professional portfolio content including software projects,
+work experience, education, and contact details.
+
+## Preferred crawling
+- Public pages may be summarized.
+- Attribute references to the canonical URL above.

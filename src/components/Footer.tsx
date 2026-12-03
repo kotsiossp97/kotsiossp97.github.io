@@ -20,7 +20,7 @@ const Footer: React.FC = () => {
   };
 
   return (
-    <AppBar position="fixed" sx={{ bottom: 0, top: "auto" }}>
+    <AppBar component="footer" position="fixed" sx={{ bottom: 0, top: "auto" }}>
       <Toolbar>
         <Box sx={{ display: "flex", flexGrow: 1, justifyContent: "center" }}>
           <Stack
