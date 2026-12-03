@@ -1,13 +1,29 @@
 import helloVideo from "@/assets/Hello.mp4";
 import VideoWithOverlay from "@/components/VideoWithOverlay";
 import { Contacts, School, Work, WorkHistory } from "@mui/icons-material";
-import { Box, Button, Divider, Fade, Stack } from "@mui/material";
+import { Box, Button, Divider, Fade, Stack, Typography } from "@mui/material";
 import React from "react";
 
 const HomePage: React.FC = () => {
   return (
     <Fade in timeout={1000}>
-      <Box sx={{ display: "flex", flexDirection: "column", flexGrow: 1 }}>
+      <Box component="section" sx={{ display: "flex", flexDirection: "column", flexGrow: 1 }}>
+        <Typography
+          component="h1"
+          sx={{
+            position: "absolute",
+            width: 1,
+            height: 1,
+            p: 0,
+            m: -1,
+            overflow: "hidden",
+            clip: "rect(0, 0, 0, 0)",
+            border: 0,
+            whiteSpace: "nowrap",
+          }}
+        >
+          Konstantinos Andreou - Full-Stack Software Developer
+        </Typography>
         <VideoWithOverlay
           videoSrc={helloVideo}
           title="Hello, I'm Konstantinos"
