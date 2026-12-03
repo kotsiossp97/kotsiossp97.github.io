@@ -7,15 +7,14 @@ updates:
       interval: "weekly"
       day: "monday"
     groups:
-      minor-and-patch:
-        update-types:
-          - "minor"
-          - "patch"
+      all-actions:
+        patterns:
+          - "*"
     commit-message:
       prefix: "ci"
 
   - package-ecosystem: "npm"
-    directory: "/"
+    directory: "/frontend"
     schedule:
       interval: "weekly"
       day: "monday"
@@ -24,5 +23,8 @@ updates:
         update-types:
           - "minor"
           - "patch"
+      major:
+        update-types:
+          - "major"
     commit-message:
       prefix: "deps"
