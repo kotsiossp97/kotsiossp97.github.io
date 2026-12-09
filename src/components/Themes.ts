@@ -25,7 +25,7 @@ export const darkTheme = responsiveFontSizes(
         main: myPalette.secondary,
       },
     },
-  })
+  }),
 );
 
 export const lightTheme = responsiveFontSizes(
@@ -48,5 +48,5 @@ export const lightTheme = responsiveFontSizes(
         main: myPalette.secondary,
       },
     },
-  })
+  }),
 );

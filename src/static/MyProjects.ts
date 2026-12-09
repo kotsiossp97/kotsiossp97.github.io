@@ -78,8 +78,8 @@ export const MyProjects = [
     link: "https://github.com/kotsiossp97/weather-widget",
     date: "April 29, 2026",
     image: WeatherWidget,
-  }
-].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+  },
+].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 
 export type IProject = (typeof MyProjects)[number];
 

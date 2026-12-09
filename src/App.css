@@ -10,16 +10,30 @@
 
 @keyframes glow {
   from {
-    text-shadow: 0 0 1px #fff, 0 0 2px #fff, 0 0 3px #fcaf25, 0 0 4px #fcaf25,
-      0 0 5px #fcaf25, 0 0 6px #fcaf25, 0 0 7px #fcaf25;
+    text-shadow:
+      0 0 1px #fff,
+      0 0 2px #fff,
+      0 0 3px #fcaf25,
+      0 0 4px #fcaf25,
+      0 0 5px #fcaf25,
+      0 0 6px #fcaf25,
+      0 0 7px #fcaf25;
   }
   to {
-    text-shadow: 0 0 2px #fff, 0 0 3px #eab464, 0 0 4px #eab464, 0 0 5px #eab464,
-      0 0 6px #eab464, 0 0 7px #eab464, 0 0 8px #eab464;
+    text-shadow:
+      0 0 2px #fff,
+      0 0 3px #eab464,
+      0 0 4px #eab464,
+      0 0 5px #eab464,
+      0 0 6px #eab464,
+      0 0 7px #eab464,
+      0 0 8px #eab464;
   }
 }
 
 .boxShadow {
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
   border: solid rgba(0, 0, 0, 0.12) 1px;
 }

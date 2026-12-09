@@ -7,7 +7,10 @@ import React from "react";
 const HomePage: React.FC = () => {
   return (
     <Fade in timeout={1000}>
-      <Box component="section" sx={{ display: "flex", flexDirection: "column", flexGrow: 1 }}>
+      <Box
+        component="section"
+        sx={{ display: "flex", flexDirection: "column", flexGrow: 1 }}
+      >
         <Typography
           component="h1"
           sx={{

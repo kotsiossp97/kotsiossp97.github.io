@@ -7,7 +7,11 @@ interface IPageContentProps extends React.PropsWithChildren {
 
 const PageContent: React.FC<IPageContentProps> = ({ title, children }) => {
   return (
-    <Container component="section" sx={{ paddingTop: 4, paddingBottom: 15 }} maxWidth="xl">
+    <Container
+      component="section"
+      sx={{ paddingTop: 4, paddingBottom: 15 }}
+      maxWidth="xl"
+    >
       {title && (
         <>
           <Typography
